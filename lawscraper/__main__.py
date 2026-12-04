@@ -409,14 +409,20 @@ def cmd_rules_load(args):
     pg.load_rules(read_rules(args.out), log)
 
 
+def cmd_export_derham(args):
+    """Seed files for derham's backend: articles + Algerian seed policies built from rules/."""
+    from .derham_export import export
+    export(Path(args.out), Path(__file__).resolve().parent.parent / "rules", log)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="lawscraper", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     for name in ("crawl", "download", "jo", "extract", "ocr", "parse", "stats", "coverage", "export",
-                 "pg-init", "pg-load", "embed", "rules-load", "rules-check"):
+                 "pg-init", "pg-load", "embed", "rules-load", "rules-check", "export-derham"):
         sp = sub.add_parser(name)
-        if name == "export":
+        if name in ("export", "export-derham"):
             sp.add_argument("out")
         if name in ("rules-load", "rules-check"):
             sp.add_argument("out", nargs="?", help="rules file or folder (default rules/)")
