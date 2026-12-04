@@ -1,0 +1,50 @@
+legacy_arabic_font   16 p  loi_org_prof_notaire_ar.pdf
+legacy_arabic_font   10 p  09-03.pdf
+unmapped_font         9 p  loi_04-02_ar.pdf
+legacy_arabic_font    3 p  loi_10.06_ar.pdf
+unmapped_font         6 p  loi_04-08_ar.pdf
+legacy_arabic_font    4 p  loi_13-06_ar.pdf
+scanned               2 p  loi_18-08_ar.pdf
+ok                    8 p  loi_fr_06-02.pdf
+40 documents, 762 pages to OCR
+[1/40]   0.2 min | 36/762 pages | ar  36 p in   11s  A2011014.pdf
+[2/40]   0.4 min | 72/762 pages | ar  36 p in   11s  A2015006.pdf
+[3/40]   0.5 min | 99/762 pages | ar  27 p in    8s  A2018028.pdf
+[4/40]   0.6 min | 125/762 pages | ar  26 p in    8s  A2022085.pdf
+[5/40]   0.7 min | 134/762 pages | fr   9 p in    5s  F1990049.pdf
+[6/40]   0.8 min | 145/762 pages | ar  11 p in    4s  A1990049.pdf
+[7/40]   0.9 min | 153/762 pages | fr   8 p in    5s  F1975092.pdf
+[8/40]   1.0 min | 165/762 pages | ar  12 p in    5s  A1975092.pdf
+[9/40]   1.1 min | 193/762 pages | fr  28 p in   11s  F1995013.pdf
+[10/40]   1.3 min | 229/762 pages | ar  36 p in   11s  A1995013.pdf
+[11/40]   1.4 min | 238/762 pages | ar   9 p in    4s  loi_04-02_ar.pdf
+[12/40]   1.4 min | 244/762 pages | ar   6 p in    3s  loi_04-08_ar.pdf
+[13/40]   1.5 min | 246/762 pages | ar   2 p in    2s  loi_18-08_ar.pdf
+[14/40]   1.5 min | 249/762 pages | fr   3 p in    3s  ord-N_75-58.pdf
+[15/40]   2.1 min | 300/762 pages | fr  51 p in   38s  ord_fr_75-58.pdf
+[16/40]   2.7 min | 371/762 pages | ar  71 p in   32s  75-58.pdf
+[17/40]   3.2 min | 442/762 pages | ar  71 p in   31s  ordon_75-58.pdf
+[18/40]   3.2 min | 445/762 pages | fr   3 p in    3s  loi_fr_83-01.pdf
+[19/40]   3.3 min | 447/762 pages | fr   2 p in    2s  loi_fr_88-14.pdf
+[20/40]   3.3 min | 449/762 pages | fr   2 p in    2s  loi_fr_89-01.pdf
+[21/40]   3.3 min | 453/762 pages | ar   4 p in    2s  loi_83-01_ar.pdf
+[22/40]   3.4 min | 456/762 pages | ar   3 p in    1s  loi_88-14_ar.pdf
+[23/40]   3.4 min | 458/762 pages | ar   2 p in    1s  loi_89-01.pdf
+[24/40]   3.4 min | 467/762 pages | ar   9 p in    3s  loi_05-10_ar.pdf
+[25/40]   3.7 min | 484/762 pages | fr  17 p in   14s  ordon_75-59.pdf
+[26/40]   4.4 min | 542/762 pages | fr  58 p in   41s  ordo_fr_75-59.pdf
+[27/40]   5.0 min | 626/762 pages | ar  84 p in   37s  75_59.pdf
+[28/40]   5.2 min | 665/762 pages | fr  39 p in   16s  decret_legisl_fr_93-08.pdf
+[29/40]   5.3 min | 669/762 pages | fr   4 p in    3s  ordon_fr_96-27.pdf
+[30/40]   5.3 min | 671/762 pages | ar   2 p in    2s  loi_15-20_code_commerce_pp_5-6.pdf
+[31/40]   5.3 min | 673/762 pages | ar   2 p in    2s  loi_22-09_code_commerce_pp12-13.pdf
+[32/40]   5.6 min | 728/762 pages | ar  55 p in   14s  decret_legisl_93-08_ar.pdf
+[33/40]   5.6 min | 733/762 pages | ar   5 p in    2s  ordon_96-27_ar.pdf
+[34/40]   5.7 min | 738/762 pages | ar   5 p in    2s  loi_05-02_ar.pdf
+[35/40]   5.7 min | 739/762 pages | fr   1 p in    2s  decret_exec_fr_95-331.pdf
+[36/40]   5.7 min | 746/762 pages | fr   7 p in    4s  decret_exec_fr_95-438.pdf
+[37/40]   5.8 min | 747/762 pages | fr   1 p in    2s  decret_exec_fr_98-109.pdf
+[38/40]   5.8 min | 750/762 pages | ar   3 p in    1s  decret_execut_95-331_ar.pdf
+[39/40]   5.9 min | 760/762 pages | ar  10 p in    4s  decret_execut_95-438_ar.pdf
+[40/40]   5.9 min | 762/762 pages | ar   2 p in    2s  decret_execut_98-109_ar.pdf
+DONE ocr
